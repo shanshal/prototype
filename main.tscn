@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwc4irvmwujlt"]
+
+[ext_resource type="Script" uid="uid://baauiayibpqh3" path="res://scripts/card_manager.gd" id="1_0xm2m"]
+[ext_resource type="AudioStream" uid="uid://d1cn388jprf3e" path="res://resources/sounds/dogshit 2.wav" id="2_0xm2m"]
+
+[node name="Main" type="Node2D"]
+
+[node name="CardManager" type="Node2D" parent="."]
+script = ExtResource("1_0xm2m")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_0xm2m")
+volume_db = 24.0
+autoplay = true
